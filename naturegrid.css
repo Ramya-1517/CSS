@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background:linear-gradient(to left,rgba(117, 13, 245, 0.953),yellow) ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.outer>.inner{
+    height: 80%;
+    width: 80%;
+    /* background-color: white; */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.inner>.divbox{
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: top;
+    transition: all 2s ease-in;
+
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px black;
+    
+    }
+#box1{
+    grid-row: span 2;
+    background-image: url("https://images.pexels.com/photos/247478/pexels-photo-247478.jpeg?cs=srgb&dl=dawn-landscape-mountains-247478.jpg&fm=jpg");
+}
+#box2{
+    background-image: url("https://i.pinimg.com/originals/55/4e/3e/554e3ec2ae507f3c66b859f62f16e9e7.jpg");
+}
+#box3{
+    background-image: url("https://wallpaperaccess.com/full/2925429.jpg");
+}
+#box4{
+    grid-column: span 2;
+    background-image: url("https://images8.alphacoders.com/707/707461.jpg");
+}
+#box5{
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.eG8qEfh8thNhdpkelF86owHaEo?rs=1&pid=ImgDetMain&o=7&rm=3");
+}
+#box6{
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.yzPVzrP0h8P3VClbkyCzRgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3");
+}
+#box7{
+    background-image: url("https://wallpapercave.com/wp/wp8792723.jpg");
+}
+.divbox:hover{
+    background-position: center;
+}
+.divbox>h1{
+    text-transform: uppercase;
+    text-shadow: 2px 2px black;
+    font-weight: bold;
+    color: white;
+}
+
+.outer>h1{
+    text-transform: capitalize;
+    font-weight: bold;
+    text-shadow: 2px 3px 2px black;
+    letter-spacing: 1px;
+    color: white;
+    animation: updown 2s linear infinite;
+}
+@keyframes updown {
+    0%{
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    20%{
+        transform: translate(0,0);
+        opacity: 1;
+    }
+    80%{
+        transform: translate(0,0);
+        opacity: 1;
+    }
+    100%{
+        transform: translateY(30px);
+        opacity: 0;
+    }
+}

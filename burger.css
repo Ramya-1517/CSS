@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right,blue,white);
+    height: 100vh;
+}
+.inner{
+    height: 500px;
+    width: 500px;
+    background: linear-gradient( to right,rgba(255, 204, 0, 0.921),orangered);
+    border-radius: 10px;
+    position: relative;
+    
+}
+#juice{
+    position: absolute;
+    left: 25%;
+    bottom: 250px;
+    
+}
+#burger{
+    position: absolute;
+    bottom: 0px;
+}

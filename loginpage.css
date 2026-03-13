@@ -1,0 +1,99 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-color: red;
+    position: relative;
+}
+.upper{
+    height: 50vh;
+    background-color: blue;
+}
+.lower{
+    height: 50vh;
+    background-color: skyblue;
+}
+.center{
+    height: 80%;
+    width: 80%;
+    background-color: white;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    display: flex;
+}
+.center>.left{
+ flex-basis: 45%;
+ /*background-color: red;*/
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ gap: 20px;
+}
+.left>form{
+    background-color: white;
+    width: 350px;
+    padding: 10px 20px;
+    box-shadow: 4px 5px 5px black;
+    border-radius: 10px;
+}
+.left>form>input{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+form>label{
+    display: block;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+form>button{
+    width: 100%;
+    cursor: pointer;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.4px;
+
+}
+form>button:hover{
+    background-color: rgb(78, 78, 218);
+}
+.center>.right{
+    flex-basis: 55%;
+    padding-inline: 20px;
+    border-left: 2px black;
+}
+.right>img{
+    object-fit: contain;
+    height: 60%;
+    width: 60%;
+    object-position: right;
+}
+.right>h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+footer{
+    display: flex;
+    justify-content: space-around;
+}
+footer>.line{
+    height: 5px;
+    width: 120px;
+    background: linear-gradient(blue skyblue);
+}

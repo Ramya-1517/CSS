@@ -1,0 +1,55 @@
+*{
+    /*https://i.pravatar.cc/150*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    background: linear-gradient(to right,skyblue,white);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner{
+    height: 400px;
+    width: 400px;
+    background-color: white;
+    border-radius: 3px;
+    box-shadow: 3px 4px 5px black;
+    position: relative;
+}
+.inner>img{
+    border-radius: 50%;
+    position: absolute;
+  
+    left: 50%;
+
+    border-top: 5px solid red;
+    transform: translate(-50%,0);
+    top: -75px;
+}
+.inner>.para{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+        margin-top: 25%;
+    font-weight: bolder;
+    font-size: larger;
+}
+.para>h2{
+    padding: 20px;
+}
+.para>p{
+    padding: 20px;
+}
+.para>button{
+    border-radius: 6px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    width: 50%;
+    margin-top: 10px;
+    
+}

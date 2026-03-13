@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+     height: 100vh;
+     background-size: cover;
+     background-repeat: no-repeat;
+     background-image:url("https://wallpaperaccess.com/full/3832132.jpg") ;
+
+}
+.outer>nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+}
+nav>ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    padding: 20px;
+    gap: 90px;
+    font-size: 20px;
+    color: white;
+    text-transform: uppercase;
+    
+    
+}
+nav>ul>li{
+    animation: zoomin 1s ease-in  infinite  alternate;
+}
+@keyframes zoomin {
+    from{
+        
+    }
+    to{
+        transform: scale(0.5);
+
+    }
+}
+nav>ul>li:nth-child(1){
+    animation-delay: 0.1s;
+}
+nav>ul>li:nth-child(2){
+    animation-delay: 0.3s;
+}
+nav>ul>li:nth-child(3){
+    animation-delay: 0.5s;
+}
+nav>ul>li:nth-child(4){
+    animation-delay: 0.9s;
+}
+nav>ul>li:nth-child(5){
+    animation-delay: 1.1s;
+}
+
+nav>ul>li:hover{
+text-decoration: underline;
+text-decoration-color:black;
+
+}
+nav>h2{
+    color:red;
+    font-size: 40px;
+
+
+}
+.corner>input{
+    border: 2px solid orangered;
+    background-color:transparent;
+    
+}
+input::placeholder{
+    color:white;
+}
+.corner>button{
+    color: white;
+    padding: 5px;
+    background-color: orangered;
+    border: 1px solid orangered;
+    font-size: 15px;
+    
+}
+.inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10%;
+     padding:20px 40px;
+}
+.inner>.left{
+    padding: 40px;
+    flex-basis: 50%;
+}
+.inner>.left>h1{
+    font-size: 50px;
+    text-transform: capitalize;
+    font-weight: bolder;
+    margin-bottom: 15px;
+}
+.inner>.left>p{
+    text-align: justify;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+.inner>.left>button{
+    background-color: red;
+    color: white;
+    font-weight: bolder;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+
+
+.inner>.right{
+   
+   
+    flex-basis: 50%;
+    
+}
+.inner>.right{
+    width:300px;
+    background:rgba(0,0,0,0.85);
+    padding: 30px;
+    border-radius:10px;
+    color:white;
+}
+.inner>.right>h2{
+    padding: 8px;
+    color: red;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    text-align: center;
+    background-color: white;
+}
+
+.inner>.right>input{
+    width: 100%;
+    background:transparent ;
+    border: none;
+    border-bottom: 2px solid orangered;
+    margin: 12px ;
+    padding: 10px;
+    color: white;
+    outline: none;
+}
+.inner>.right>button{
+ width: 100%;
+ margin-top: 15px;
+ padding: 10px;
+ background-color: orangered;
+ color: white;
+ border: none;
+ font-weight: bolder;
+ cursor: pointer;
+ border-radius: 8px;
+}
+ .inner>.right>p{
+    text-align: center;
+    margin-top: 12px;
+ }
+
+
+
+
+
+

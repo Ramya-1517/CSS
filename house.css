@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    
+}
+#c1{
+     background-image: url("https://static.vecteezy.com/system/resources/thumbnails/022/870/220/small_2x/home-interior-modern-dark-living-room-interior-black-empty-wall-mock-up-generative-ai-photo.jpeg");
+}
+.navbar>nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    color: white;
+    font-weight: bolder;
+    cursor: pointer;
+    font-size: 20px;
+    text-transform: capitalize;
+
+    
+}
+.navbar>nav>ul{
+    display: flex;
+     list-style: none;
+     gap: 40px;
+     margin-top: 20px;
+
+}
+.navbar>nav>i:hover{
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-color: aqua;
+}
+
+.navbar>nav>ul>li:hover{
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-color: aqua;
+    
+}
+.inner{
+    margin-top: 15%;
+    text-align: center;
+    color: white;
+    font-weight: bolder;
+
+}
+.inner>h1{
+    font-size: 45px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    margin-bottom: 10px;
+    
+}
+.inner>p{
+    color: white;
+    font-size: 20px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.button1>button{
+    margin: 30px;
+    border-radius: 30px;
+    padding: 10px;
+    font-style: italic;
+    text-transform: capitalize;
+    border: 1px solid white;
+    color:white;
+    background-color: rgba(0, 0, 0, 0);
+    font-size: bolder;
+    transition: transform 1s ease-in;
+    
+
+}
+.button1>button:hover{
+    
+    color: white;
+    transform: scale(1.2);
+    
+}

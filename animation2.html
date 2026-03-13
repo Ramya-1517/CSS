@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        box-sizing: border-box;
+    }
+    .outer{
+        height: 100vh;
+        background: linear-gradient(red,yellow);
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+
+    }
+    .inner{
+        height: 400px;
+        width: 400px;
+        border: 3px solid white;
+        border-radius: 50%;
+        animation: rotatebox 2s linear infinite alternate-reverse;
+    }
+    .inner>.box{
+        height: 100px;
+        width: 100px;
+        border: 3px solid white;
+        border-radius: 50%;
+    }
+    @keyframes rotatebox {
+        from{
+
+        }
+        to{
+            
+            transform: rotate(350deg);
+            
+        }
+    }
+    .inner2{    
+        width: 500px;
+        height: 500px;
+        border: 2px solid white ;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+
+    }
+    .circle{
+        height: 30px;
+        width: 30px;
+        border-radius: 50%;
+        border: 2px solid black;
+        animation:up_down 1s ease-in infinite alternate;
+
+    }
+    #c1{
+        background-color: red;
+    }
+    #c2{
+        background-color: blue;
+        animation-delay: 0.1s;
+    }
+    #c3{
+        background-color: aqua;
+        animation-delay: 0.2s;
+
+    }
+    #c4{
+        background-color: blueviolet;
+        animation-delay: 0.3s;
+    }
+    #c5{
+        background-color: yellow;
+        animation-delay: 0.4s;
+    }
+    @keyframes up_down {
+        from{
+            transform: translateY(-80px);
+        }
+        to{
+            transform: translateY(80px);
+        }
+        
+    }
+</style>
+<body>
+    <div class="outer">
+        <div class="inner">
+            <div class="box">
+
+            </div>
+
+        </div>
+        <div class="inner2">
+            <div class="circle" id="c1"></div>
+            <div class="circle" id="c2"></div>
+            <div class="circle" id="c3"></div>
+            <div class="circle" id="c4"></div>
+            <div class="circle" id="c5"></div>
+        </div>
+    </div>
+</body>
+</html>

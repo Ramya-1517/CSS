@@ -1,0 +1,64 @@
+header >h1 {
+    text-align: center;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    
+}
+header > p{
+    text-align: justify;
+    font-size: 20px;
+    text-indent: 100px;
+
+}
+header > button{
+    display: block;
+    margin: auto;
+    cursor: pointer;
+}
+header > button:hover{
+    background-color: blue;
+    color: white;
+}
+header > p::first-letter{
+    font-size: 40px;
+    color: rgba(237, 25, 10, 0.968);
+}
+header > p::first-line{
+    font-style: italic;
+}
+header > h1::after{
+    content: "*";
+    color: red;
+}
+header > h1::before{
+    content: "*";
+    color:green;
+}
+header >p::selection{
+    background-color: aqua;
+    color: black;
+}
+section > ol>li:nth-child(2n){
+    background-color: blue;
+    color: white;
+}
+section > ol>li:nth-child(2n+1){
+    background-color: yellow;
+    color: black;
+}
+ol>li:nth-child(2n+1)::marker{
+    color:brown;
+    
+}
+ol>li:nth-child(2n)::marker{
+    color:green;
+    
+}
+ol>li:nth-child(2n):hover{
+    background-color: green;
+    color: white;
+}
+ol>li:nth-child(2n+1):hover{
+    background-color: green;
+    color: white;
+}

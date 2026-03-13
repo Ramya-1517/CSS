@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+   /*background-color: black;*/
+    color:aliceblue;
+    display: flex;
+}
+.outer>.left{
+    flex-basis: 55%;
+   background-color: rgb(236, 233, 233);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.outer>.right{
+    flex-basis: 45%;
+    background-color:red;
+    border-radius: 10%;
+}
+.left>img{
+    height: 60%;
+}

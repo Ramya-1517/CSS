@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation3</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .outer{
+            height: 100vh;
+            background: linear-gradient(to right,rgba(0, 0, 0, 0.704),rgba(255, 0, 0, 0.594),white);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .outer>.inner{
+            height: 400px;
+            width: 400px;
+            background-color: white;
+            border-radius: 10px;
+        }
+        .inner>.circle{
+            height: 100px;
+            width: 100px;
+            background-color: green;
+            border-radius: 50%;
+            animation: identifier 3s linear infinite ;
+        }
+        @keyframes identifier {
+            0%{
+                transform: translate(0,0);
+            }
+            25%{
+                transform: translate(300px,0);
+                background-color: yellow;
+            }
+            50%{
+                transform: translate(300px,300px);
+                background-color: pink;
+            }
+            75%{
+                transform: translate(0,300px);
+                background-color: azure;
+            }
+            
+            
+
+            
+
+        }
+    </style>
+</head>
+<body>
+    <div class="outer">
+        <div class="inner">
+            <div class="circle"></div>
+        </div>
+    </div>
+</body>
+</html>

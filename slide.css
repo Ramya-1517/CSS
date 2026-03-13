@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    overflow: auto;
+  
+
+}
+.outer>.inner{
+    height: 250px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 5px rgba(0, 0, 0, 0.117);
+    cursor: pointer;
+}
+.outer>.inner>img:hover{
+    transform: scale(1.04);
+}

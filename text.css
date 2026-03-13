@@ -1,0 +1,68 @@
+header{
+    background-color: blanchedalmond;
+    height: 250px;
+    width: 500px;
+}
+main{
+    background-color: cadetblue;
+    height: 300px;
+    width: 600px;
+}
+/* decendant selector */
+header h1{
+    text-align: center;
+}
+header p{
+    font-style: 21px;
+    font-style: italic;
+}
+main > p {
+    background-color: yellow;
+}
+main >article{
+    background-color: beige;
+}
+/* combinator selector */
+section>ul>#list5 + li{ /* #list ~li*/
+    background-color: blue;
+    color: aliceblue;
+}
+header > button:hover{
+    background-color: cadetblue;
+}
+section > button:active{
+    background-color: blueviolet;
+}
+section > ul > li:nth-child(3){
+    background-color: brown;
+}
+ aside > h1{
+    color: red;
+    text-align: center;
+    text-transform: capitalize;
+    text-decoration: underline;/* line through ,upperline */
+    text-decoration-color:rgb(51, 0, 255);
+    text-decoration-style:wavy; 
+    letter-spacing: 5px;
+    text-shadow: 3px 3px 4px yellow; /* rember that x axis y axis 1-xaxix,2-yaxis,3-blur,4-color */
+    
+    
+ }
+ aside > p{
+    text-align: justify;
+    word-spacing: 5px;
+   text-indent: 100px;
+
+ }
+ aside a{
+    text-decoration: none;
+ } /*attribute selector */
+ input[type="text"]{
+    background-color: rgb(16, 129, 228);
+ }
+ input[type="tel"]{
+    background-color: rgb(255, 255, 240);
+ }
+ input[type="password"]{
+    background-color:red;
+ }
